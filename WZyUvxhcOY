@@ -1,0 +1,18 @@
+```python
+import random
+
+animals = ['dog', 'cat', 'bird', 'elephant', 'lion']
+random_animal = random.choice(animals)
+
+if random_animal == 'dog' or random_animal == 'cat':
+    print("It's a pet!")
+elif random_animal == 'bird':
+    print("It can fly!")
+elif random_animal == 'elephant':
+    print("It's the largest land animal!")
+elif random_animal == 'lion':
+    print("It's the king of the jungle!")
+else:
+    print("It's a mystery animal!")
+
+```
